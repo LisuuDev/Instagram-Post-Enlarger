@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Instagram Post Enlarger",
-  "version": "1.1",
+  "version": "1.1.1",
   "description": "Removes the width limitation for Instagram posts on permalink pages, allowing content to expand to the full width of the browser.",
   "homepage_url": "https://github.com/LisuuDev/Instagram-Post-Enlarger",
   "icons": {
